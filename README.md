@@ -65,6 +65,7 @@ Four EC2 instances are used, all of type **c7i.flex.large** running in `ap-south
 | SONARQUBE     | Static Code Analysis        | c7i.flex.large  |
 | NEXUS         | Artifact Repository Manager | c7i.flex.large  |
 | tomcat        | Application Deployment      | c7i.flex.large  |
+<img width="3839" height="2022" alt="Screenshot 2026-05-18 223016" src="https://github.com/user-attachments/assets/302a936e-3798-4ce7-867a-daaeb7f6e0d4" />
 
 ### Launching EC2 Instances
 
@@ -267,6 +268,8 @@ Start → git clone → build → scan sc → nexus-update → tomcat → End
 | `nexus-update` | Uploads the built `.jar` artifact to Nexus Repository               |
 | `tomcat`       | Copies the `.war` file to Tomcat via SCP and restarts the server    |
 
+<img width="3839" height="2027" alt="Screenshot 2026-05-18 223001" src="https://github.com/user-attachments/assets/5e09a8cd-fc68-4866-8703-6577baa18052" />
+
 ### Full Jenkinsfile
 
 ```groovy
@@ -329,7 +332,7 @@ pipeline {
 > **Note:** Replace `<NEXUS_PUBLIC_IP>` and `<TOMCAT_PUBLIC_IP>` with your actual EC2 instance public IP addresses.
 
 ---
-
+<img width="3839" height="2016" alt="Screenshot 2026-05-18 223043" src="https://github.com/user-attachments/assets/e9b1c961-7e98-4dfb-b79a-7663dbf4e437" />
 ## Running the Pipeline
 
 1. Open Jenkins at `http://<JENKINS_PUBLIC_IP>:8080`.
@@ -392,3 +395,9 @@ The application provides the following navigation options:
 | Tomcat      | 11.x                 | Application Server         |
 | AWS EC2     | c7i.flex.large       | Cloud Infrastructure       |
 | Ubuntu      | 22.04 LTS            | Operating System           |
+
+
+Author
+
+KISHORE HC
+AWS DEVOPS
